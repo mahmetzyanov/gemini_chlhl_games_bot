@@ -1,0 +1,6 @@
+{
+  "name": "ЧЛХЛ Telegram Bot — Техническая спецификация",
+  "description": "Полная инженерная спецификация Telegram-бота для парсинга сайта chlhl.ru, хранения матчей в SQLite и управления подписками на дивизионы и команды.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
